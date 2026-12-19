@@ -1,0 +1,51 @@
+﻿year,n,construct,matched,percent,density_per_1000_words
+2017,3,Individual cognitive-affective,3,100.0,37.1
+2017,3,Relational-dialogic,3,100.0,17.1
+2017,3,Agentic,0,0.0,0.0
+2017,3,Socio-political,1,33.3,1.2
+2017,3,Digitally mediated,1,33.3,1.2
+2018,1,Individual cognitive-affective,1,100.0,29.2
+2018,1,Relational-dialogic,0,0.0,0.0
+2018,1,Agentic,0,0.0,0.0
+2018,1,Socio-political,0,0.0,0.0
+2018,1,Digitally mediated,0,0.0,0.0
+2019,8,Individual cognitive-affective,8,100.0,11.6
+2019,8,Relational-dialogic,5,62.5,9.0
+2019,8,Agentic,2,25.0,2.0
+2019,8,Socio-political,0,0.0,0.0
+2019,8,Digitally mediated,5,62.5,11.5
+2020,13,Individual cognitive-affective,12,92.3,15.4
+2020,13,Relational-dialogic,7,53.8,5.2
+2020,13,Agentic,6,46.2,3.6
+2020,13,Socio-political,2,15.4,0.6
+2020,13,Digitally mediated,4,30.8,3.4
+2021,39,Individual cognitive-affective,34,87.2,19.3
+2021,39,Relational-dialogic,25,64.1,8.0
+2021,39,Agentic,9,23.1,2.7
+2021,39,Socio-political,2,5.1,0.2
+2021,39,Digitally mediated,16,41.0,6.0
+2022,46,Individual cognitive-affective,43,93.5,16.0
+2022,46,Relational-dialogic,24,52.2,9.0
+2022,46,Agentic,17,37.0,4.2
+2022,46,Socio-political,5,10.9,1.0
+2022,46,Digitally mediated,20,43.5,10.0
+2023,73,Individual cognitive-affective,66,90.4,18.6
+2023,73,Relational-dialogic,48,65.8,10.1
+2023,73,Agentic,18,24.7,2.5
+2023,73,Socio-political,10,13.7,0.8
+2023,73,Digitally mediated,32,43.8,6.3
+2024,106,Individual cognitive-affective,96,90.6,17.0
+2024,106,Relational-dialogic,53,50.0,8.0
+2024,106,Agentic,31,29.2,3.9
+2024,106,Socio-political,11,10.4,0.6
+2024,106,Digitally mediated,38,35.8,7.3
+2025,117,Individual cognitive-affective,107,91.5,21.8
+2025,117,Relational-dialogic,68,58.1,8.6
+2025,117,Agentic,42,35.9,5.6
+2025,117,Socio-political,21,17.9,1.3
+2025,117,Digitally mediated,65,55.6,16.0
+2026,314,Individual cognitive-affective,283,90.1,20.9
+2026,314,Relational-dialogic,196,62.4,7.7
+2026,314,Agentic,120,38.2,4.5
+2026,314,Socio-political,63,20.1,1.6
+2026,314,Digitally mediated,205,65.3,22.0

@@ -1,0 +1,18 @@
+﻿level,construct,early_percent,recent_percent,percentage_point_change,odds_ratio_recent_vs_early,fisher_p,fisher_q_bh
+frame,Individual cognitive-affective,90.6,90.5,-0.1,0.98,1,1
+frame,Relational-dialogic,62.5,61.3,-1.2,0.95,0.891,1
+frame,Agentic,26.6,37.6,11.0,1.66,0.0953,0.159
+frame,Socio-political,7.8,19.5,11.7,2.86,0.0227,0.0569
+frame,Digitally mediated,40.6,62.6,22.0,2.45,0.000997,0.00499
+dimension,Cognitive,82.8,79.6,-3.2,0.81,0.618,0.824
+dimension,Affective,45.3,47.1,1.8,1.07,0.893,1
+dimension,Individual capacity,34.4,35.3,0.9,1.04,1,1
+dimension,Dialogic,26.6,21.1,-5.4,0.74,0.332,0.665
+dimension,Social-relational,50.0,55.0,5.0,1.22,0.502,0.824
+dimension,Explicit agency,7.8,20.4,12.6,3.03,0.0156,0.0934
+dimension,Self-regulation,10.9,20.0,9.0,2.03,0.0889,0.267
+dimension,Proactivity,12.5,7.0,-5.5,0.52,0.131,0.314
+dimension,Equity/inclusion,7.8,18.8,11.0,2.73,0.0329,0.131
+dimension,Power/critical,0.0,0.9,0.9,infinite (no early cases),1,1
+dimension,AI-specific,0.0,40.6,40.6,infinite (no early cases),6.9e-14,8.28e-13
+dimension,Digital infrastructure,40.6,44.3,3.7,1.16,0.593,0.824

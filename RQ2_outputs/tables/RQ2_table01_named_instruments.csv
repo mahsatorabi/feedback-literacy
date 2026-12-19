@@ -1,0 +1,8 @@
+﻿instrument,documents,strong_design_percent,performance_outcome_percent,self_report_percent,regex
+Feedback Literacy Behaviour Scale (FLBS),10,40.0,30.0,100.0,feedback literacy behaviou?r scale|\bflbs\b
+Student Feedback Literacy Scale (SFLS),13,23.1,23.1,100.0,student(?: writing)? feedback literacy scale|\bsfls\b
+Teacher Feedback Literacy Scale (TFLS),6,33.3,33.3,100.0,teacher(?: technology[- ]enhanced)? feedback literacy scale|\btfls\b
+Generic Feedback Literacy Scale,30,33.3,33.3,96.7,feedback literacy scale
+Feedback Orientation Scale,3,66.7,66.7,100.0,feedback orientation scale
+AI Feedback Literacy Scale,0,,,,ai feedback literacy scale|\baifl scale\b
+Teacher Leadership Inventory,1,0.0,0.0,100.0,teacher leadership inventory

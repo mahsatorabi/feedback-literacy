@@ -1,0 +1,16 @@
+﻿theme_a,theme_b,phi_ai,phi_human,joint_ai_percent,joint_human_percent,fisher_p,fisher_q_bh
+Agency/autonomy,Trust/acceptance,0.083,0.031,16.9,6.1,0.000745,0.00102
+Agency/autonomy,Ethics/risk,0.123,0.104,19.0,4.7,6.47e-06,1.62e-05
+Agency/autonomy,Equity/inclusion,0.089,0.08,13.8,6.1,0.0112,0.0125
+Agency/autonomy,Feedback uptake,0.019,0.11,27.0,19.7,0.0973,0.0973
+Agency/autonomy,Conceptual redefinition,0.073,0.022,22.2,7.0,1.34e-05,2.86e-05
+Trust/acceptance,Ethics/risk,0.28,0.145,19.6,3.3,1.07e-07,5.36e-07
+Trust/acceptance,Equity/inclusion,0.071,-0.044,11.1,1.9,0.00012,0.00018
+Trust/acceptance,Feedback uptake,0.186,-0.094,25.9,7.0,2.34e-07,8.02e-07
+Trust/acceptance,Conceptual redefinition,-0.01,0.054,16.4,4.2,4.52e-05,7.53e-05
+Ethics/risk,Equity/inclusion,0.109,0.042,12.7,1.9,1.7e-05,3.2e-05
+Ethics/risk,Feedback uptake,-0.066,-0.061,21.7,4.2,9.27e-08,5.36e-07
+Ethics/risk,Conceptual redefinition,0.004,0.03,18.0,2.3,8.69e-08,5.36e-07
+Equity/inclusion,Feedback uptake,0.02,0.076,17.5,8.9,0.0116,0.0125
+Equity/inclusion,Conceptual redefinition,0.077,0.157,14.8,5.2,0.00122,0.00153
+Feedback uptake,Conceptual redefinition,0.093,0.014,31.7,10.8,2.67e-07,8.02e-07

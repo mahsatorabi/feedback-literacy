@@ -1,0 +1,26 @@
+﻿scenario,n,construct,OR_per_year,ci95_low,ci95_high,p
+articles_only,576,Individual cognitive-affective,0.89,0.742,1.067,0.209
+articles_only,576,Relational-dialogic,1.016,0.923,1.119,0.746
+articles_only,576,Agentic,1.059,0.956,1.172,0.274
+articles_only,576,Socio-political,1.163,0.995,1.361,0.0579
+articles_only,576,Digitally mediated,1.252,1.131,1.386,1.47e-05
+exclude_2026,406,Individual cognitive-affective,0.921,0.735,1.153,0.472
+exclude_2026,406,Relational-dialogic,0.933,0.825,1.056,0.273
+exclude_2026,406,Agentic,1.054,0.923,1.203,0.438
+exclude_2026,406,Socio-political,1.076,0.886,1.307,0.458
+exclude_2026,406,Digitally mediated,1.067,0.944,1.206,0.3
+exclude_health,632,Individual cognitive-affective,0.898,0.767,1.052,0.183
+exclude_health,632,Relational-dialogic,0.988,0.901,1.083,0.793
+exclude_health,632,Agentic,1.129,1.021,1.248,0.0179
+exclude_health,632,Socio-political,1.263,1.082,1.475,0.00312
+exclude_health,632,Digitally mediated,1.285,1.167,1.414,3.2e-07
+title_abstract_only,720,Individual cognitive-affective,0.982,0.859,1.123,0.794
+title_abstract_only,720,Relational-dialogic,1.008,0.927,1.096,0.849
+title_abstract_only,720,Agentic,1.093,0.997,1.199,0.0589
+title_abstract_only,720,Socio-political,1.173,1.028,1.338,0.0179
+title_abstract_only,720,Digitally mediated,1.207,1.107,1.316,2.12e-05
+2017_2024_only,289,Individual cognitive-affective,0.893,0.659,1.209,0.463
+2017_2024_only,289,Relational-dialogic,0.908,0.771,1.069,0.245
+2017_2024_only,289,Agentic,1.019,0.855,1.214,0.833
+2017_2024_only,289,Socio-political,1.025,0.79,1.33,0.851
+2017_2024_only,289,Digitally mediated,0.962,0.819,1.129,0.633

@@ -1,0 +1,6 @@
+﻿construct,mean_density_early,mean_density_recent,spearman_rho_year,spearman_p,rate_ratio_per_year,ci95_low,ci95_high,p,q_bh
+Individual cognitive-affective,18.5,21.1,0.064,0.0886,1.04,1.004,1.078,0.03,0.0499
+Relational-dialogic,7.8,8.0,-0.003,0.945,0.985,0.928,1.045,0.607,0.607
+Agentic,2.6,4.8,0.089,0.0172,1.11,1.001,1.231,0.048,0.06
+Socio-political,0.3,1.5,0.117,0.00165,1.233,1.047,1.452,0.012,0.0299
+Digitally mediated,5.8,20.4,0.283,1.06e-14,1.329,1.229,1.436,8.37e-13,4.18e-12

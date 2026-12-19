@@ -1,0 +1,33 @@
+﻿scenario,n,outcome,predictor,OR,ci95_low,ci95_high,p
+articles_only,576,Strong design,Perceptual self-report,1.344,0.925,1.952,0.12
+articles_only,576,Strong design,Performance/objective data,1.611,1.09,2.381,0.0167
+articles_only,576,Strong design,Behavioural/observational data,1.316,0.87,1.99,0.193
+articles_only,576,Strong design,Number of coded dimensions,1.153,1.017,1.308,0.0267
+articles_only,576,Performance outcome,Perceptual self-report,1.05,0.688,1.605,0.82
+articles_only,576,Performance outcome,Performance/objective data,30.109,15.709,57.709,1.1e-24
+articles_only,576,Performance outcome,Behavioural/observational data,1.142,0.722,1.807,0.571
+articles_only,576,Performance outcome,Number of coded dimensions,0.848,0.731,0.984,0.0295
+exclude_2026,406,Strong design,Perceptual self-report,1.115,0.706,1.762,0.641
+exclude_2026,406,Strong design,Performance/objective data,1.226,0.779,1.928,0.379
+exclude_2026,406,Strong design,Behavioural/observational data,1.136,0.692,1.863,0.614
+exclude_2026,406,Strong design,Number of coded dimensions,1.266,1.07,1.499,0.0061
+exclude_2026,406,Performance outcome,Perceptual self-report,0.88,0.512,1.512,0.643
+exclude_2026,406,Performance outcome,Performance/objective data,32.931,16.392,66.156,9.44e-23
+exclude_2026,406,Performance outcome,Behavioural/observational data,1.455,0.81,2.616,0.21
+exclude_2026,406,Performance outcome,Number of coded dimensions,0.83,0.675,1.02,0.0766
+exclude_health,632,Strong design,Perceptual self-report,1.22,0.848,1.756,0.284
+exclude_health,632,Strong design,Performance/objective data,1.432,0.982,2.087,0.0618
+exclude_health,632,Strong design,Behavioural/observational data,1.169,0.785,1.741,0.441
+exclude_health,632,Strong design,Number of coded dimensions,1.143,1.016,1.287,0.0259
+exclude_health,632,Performance outcome,Perceptual self-report,1.294,0.858,1.952,0.219
+exclude_health,632,Performance outcome,Performance/objective data,27.916,14.94,52.164,1.68e-25
+exclude_health,632,Performance outcome,Behavioural/observational data,1.125,0.723,1.751,0.602
+exclude_health,632,Performance outcome,Number of coded dimensions,0.839,0.73,0.964,0.013
+title_abstract_only,720,Strong design,Perceptual self-report,1.283,0.912,1.804,0.152
+title_abstract_only,720,Strong design,Performance/objective data,1.475,1.036,2.101,0.0311
+title_abstract_only,720,Strong design,Behavioural/observational data,1.189,0.819,1.728,0.363
+title_abstract_only,720,Strong design,Number of coded dimensions,1.132,1.014,1.265,0.0276
+title_abstract_only,720,Performance outcome,Perceptual self-report,1.137,0.773,1.671,0.515
+title_abstract_only,720,Performance outcome,Performance/objective data,28.856,16.112,51.68,1.19e-29
+title_abstract_only,720,Performance outcome,Behavioural/observational data,1.077,0.713,1.628,0.724
+title_abstract_only,720,Performance outcome,Number of coded dimensions,0.816,0.717,0.93,0.00221

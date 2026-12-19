@@ -1,0 +1,11 @@
+﻿frame_a,frame_b,phi_all,phi_early,phi_recent,early_joint_percent,recent_joint_percent,joint_percentage_point_change,fisher_p_change,fisher_q_bh
+Individual cognitive-affective,Relational-dialogic,-0.03,-0.138,0.002,54.7,55.5,0.8,1,1
+Individual cognitive-affective,Agentic,0.059,0.072,0.105,25.0,35.5,10.5,0.12,0.171
+Individual cognitive-affective,Socio-political,-0.004,-0.106,-0.04,6.2,17.2,11.0,0.0262,0.0873
+Individual cognitive-affective,Digitally mediated,0.076,-0.061,0.109,35.9,58.2,22.3,0.00111,0.00553
+Relational-dialogic,Agentic,0.06,-0.046,0.086,15.6,25.1,9.5,0.116,0.171
+Relational-dialogic,Socio-political,-0.019,-0.015,-0.078,4.7,10.4,5.7,0.178,0.222
+Relational-dialogic,Digitally mediated,0.04,-0.016,0.006,25.0,38.5,13.5,0.0378,0.091
+Agentic,Socio-political,0.023,-0.043,0.066,1.6,8.6,7.0,0.0455,0.091
+Agentic,Digitally mediated,0.098,-0.137,0.114,7.8,26.2,18.4,0.000801,0.00553
+Socio-political,Digitally mediated,0.048,0.233,0.017,6.2,12.5,6.3,0.209,0.232

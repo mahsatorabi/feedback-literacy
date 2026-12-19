@@ -1,0 +1,161 @@
+﻿contrast,term,count_a,count_b,log_odds_a_vs_b,z,direction
+strong design vs other,pre,61,37,1.215,5.83,more frequent in A
+strong design vs other,sfl,30,15,1.407,4.45,more frequent in A
+strong design vs other,rhetorical,23,7,1.903,4.41,more frequent in A
+strong design vs other,level,46,35,0.988,4.4,more frequent in A
+strong design vs other,stage,37,24,1.147,4.38,more frequent in A
+strong design vs other,non,38,26,1.094,4.3,more frequent in A
+strong design vs other,follow,23,2,3.154,4.28,more frequent in A
+strong design vs other,pre service_teacher,23,10,1.546,4.08,more frequent in A
+strong design vs other,improved,19,6,1.866,3.99,more frequent in A
+strong design vs other,service_teacher,24,12,1.407,3.98,more frequent in A
+strong design vs other,effect,29,18,1.191,3.97,more frequent in A
+strong design vs other,instructor,38,30,0.95,3.89,more frequent in A
+strong design vs other,peer_feedback_literacy,27,17,1.176,3.8,more frequent in A
+strong design vs other,semester,21,10,1.455,3.79,more frequent in A
+strong design vs other,trainee,16,4,2.099,3.76,more frequent in A
+strong design vs other,mixed,43,39,0.812,3.67,more frequent in A
+strong design vs other,artificial_intelligence_ai,16,5,1.876,3.66,more frequent in A
+strong design vs other,trainer,16,6,1.694,3.54,more frequent in A
+strong design vs other,formative_feedback,24,17,1.058,3.34,more frequent in A
+strong design vs other,person,13,4,1.891,3.31,more frequent in A
+strong design vs other,three,16,8,1.406,3.25,more frequent in A
+strong design vs other,self evaluation,12,3,2.099,3.25,more frequent in A
+strong design vs other,revision,40,40,0.714,3.19,more frequent in A
+strong design vs other,large_language_model,11,2,2.417,3.15,more frequent in A
+strong design vs other,week,17,10,1.244,3.12,more frequent in A
+strong design vs other,self,143,209,0.336,3.1,more frequent in A
+strong design vs other,reciprocal,11,3,2.012,3.09,more frequent in A
+strong design vs other,assess,16,9,1.289,3.09,more frequent in A
+strong design vs other,post,30,27,0.819,3.09,more frequent in A
+strong design vs other,increase,15,8,1.342,3.07,more frequent in A
+strong design vs other,pre_post,12,1,3.196,3.07,more frequent in A
+strong design vs other,ai_feedback_literacy,18,12,1.119,3.0,more frequent in A
+strong design vs other,task,35,35,0.714,2.99,more frequent in A
+strong design vs other,higher,30,28,0.783,2.98,more frequent in A
+strong design vs other,adoption,12,5,1.588,2.98,more frequent in A
+strong design vs other,methods,21,16,0.985,2.97,more frequent in A
+strong design vs other,chatgpt,36,37,0.686,2.93,more frequent in A
+strong design vs other,within,10,3,1.917,2.91,more frequent in A
+strong design vs other,text,19,14,1.019,2.89,more frequent in A
+strong design vs other,workplace,28,26,0.788,2.89,more frequent in A
+performance-only vs self-report-only,assessment,54,24,1.148,4.68,more frequent in A
+performance-only vs self-report-only,outcome,32,6,2.009,4.52,more frequent in A
+performance-only vs self-report-only,agency,28,9,1.47,3.84,more frequent in A
+performance-only vs self-report-only,peer_assessment,22,4,2.038,3.76,more frequent in A
+performance-only vs self-report-only,revision,23,7,1.524,3.53,more frequent in A
+performance-only vs self-report-only,focused,19,4,1.892,3.44,more frequent in A
+performance-only vs self-report-only,assessment_literacy,18,3,2.125,3.41,more frequent in A
+performance-only vs self-report-only,scoping_review,18,5,1.615,3.2,more frequent in A
+performance-only vs self-report-only,literacy,30,16,0.964,3.12,more frequent in A
+performance-only vs self-report-only,medical_education,14,3,1.874,2.95,more frequent in A
+performance-only vs self-report-only,teamwork,14,1,2.968,2.88,more frequent in A
+performance-only vs self-report-only,experimental,13,3,1.8,2.81,more frequent in A
+performance-only vs self-report-only,intercultural,13,1,2.894,2.8,more frequent in A
+performance-only vs self-report-only,text,13,1,2.894,2.8,more frequent in A
+performance-only vs self-report-only,benefit,15,5,1.433,2.78,more frequent in A
+performance-only vs self-report-only,decision,12,3,1.72,2.67,more frequent in A
+performance-only vs self-report-only,uptake,12,3,1.72,2.67,more frequent in A
+performance-only vs self-report-only,self assessment,13,4,1.512,2.65,more frequent in A
+performance-only vs self-report-only,culture,13,4,1.512,2.65,more frequent in A
+performance-only vs self-report-only,dialogic_feedback,16,7,1.161,2.56,more frequent in A
+performance-only vs self-report-only,iterative,10,1,2.633,2.52,more frequent in A
+performance-only vs self-report-only,bias,10,1,2.633,2.52,more frequent in A
+performance-only vs self-report-only,faculty,11,3,1.633,2.51,more frequent in A
+performance-only vs self-report-only,highlight,10,2,1.942,2.51,more frequent in A
+performance-only vs self-report-only,llm,13,5,1.29,2.45,more frequent in A
+performance-only vs self-report-only,diverse,13,5,1.29,2.45,more frequent in A
+performance-only vs self-report-only,framework,31,22,0.678,2.43,more frequent in A
+performance-only vs self-report-only,mapping,9,1,2.528,2.4,more frequent in A
+performance-only vs self-report-only,self evaluation,9,2,1.837,2.35,more frequent in A
+performance-only vs self-report-only,guidance,9,2,1.837,2.35,more frequent in A
+performance-only vs self-report-only,mode,9,2,1.837,2.35,more frequent in A
+performance-only vs self-report-only,issue,9,2,1.837,2.35,more frequent in A
+performance-only vs self-report-only,variation,9,2,1.837,2.35,more frequent in A
+performance-only vs self-report-only,analytics,10,3,1.537,2.34,more frequent in A
+performance-only vs self-report-only,level,20,12,0.846,2.32,more frequent in A
+performance-only vs self-report-only,human,11,4,1.345,2.31,more frequent in A
+performance-only vs self-report-only,sustained,11,4,1.345,2.31,more frequent in A
+performance-only vs self-report-only,professionalism,8,1,2.41,2.28,more frequent in A
+performance-only vs self-report-only,university_teacher,8,2,1.719,2.18,more frequent in A
+performance-only vs self-report-only,medical_school,8,2,1.719,2.18,more frequent in A
+strong design vs other,higher_education,35,132,-0.616,-3.24,more frequent in B
+strong design vs other,challenge,6,49,-1.387,-3.21,more frequent in B
+strong design vs other,topic,2,35,-2.147,-2.96,more frequent in B
+strong design vs other,discipline,10,52,-0.936,-2.71,more frequent in B
+strong design vs other,type,3,31,-1.621,-2.68,more frequent in B
+strong design vs other,way,9,48,-0.961,-2.65,more frequent in B
+strong design vs other,teacher,36,121,-0.501,-2.64,more frequent in B
+strong design vs other,socio,6,39,-1.159,-2.64,more frequent in B
+strong design vs other,internal_feedback,1,27,-2.578,-2.54,more frequent in B
+strong design vs other,supervisor,5,34,-1.204,-2.51,more frequent in B
+strong design vs other,background,5,33,-1.174,-2.45,more frequent in B
+strong design vs other,educator,14,59,-0.726,-2.44,more frequent in B
+strong design vs other,field,2,24,-1.77,-2.41,more frequent in B
+strong design vs other,communication,2,23,-1.728,-2.35,more frequent in B
+strong design vs other,giving,1,22,-2.374,-2.33,more frequent in B
+strong design vs other,literature,8,40,-0.897,-2.32,more frequent in B
+strong design vs other,feedback_literacy,243,589,-0.175,-2.3,more frequent in B
+strong design vs other,lower,2,22,-1.683,-2.28,more frequent in B
+strong design vs other,facilitate,2,22,-1.683,-2.28,more frequent in B
+strong design vs other,feedback_engagement,11,48,-0.761,-2.28,more frequent in B
+strong design vs other,writing_teacher,1,20,-2.279,-2.23,more frequent in B
+strong design vs other,fsb,4,27,-1.196,-2.23,more frequent in B
+strong design vs other,analytics,3,24,-1.366,-2.23,more frequent in B
+strong design vs other,respect,1,19,-2.228,-2.18,more frequent in B
+strong design vs other,multiple_source,1,19,-2.228,-2.18,more frequent in B
+strong design vs other,critical_thinking,7,35,-0.896,-2.17,more frequent in B
+strong design vs other,structure,5,29,-1.045,-2.16,more frequent in B
+strong design vs other,idea,5,29,-1.045,-2.16,more frequent in B
+strong design vs other,set,6,32,-0.961,-2.16,more frequent in B
+strong design vs other,component,2,20,-1.588,-2.14,more frequent in B
+strong design vs other,subject,2,20,-1.588,-2.14,more frequent in B
+strong design vs other,explored,14,54,-0.637,-2.13,more frequent in B
+strong design vs other,international,1,18,-2.174,-2.12,more frequent in B
+strong design vs other,concept,12,48,-0.674,-2.09,more frequent in B
+strong design vs other,constructive_feedback,3,22,-1.279,-2.08,more frequent in B
+strong design vs other,essential,5,28,-1.01,-2.08,more frequent in B
+strong design vs other,difficulty,4,25,-1.119,-2.08,more frequent in B
+strong design vs other,flbs,2,19,-1.537,-2.07,more frequent in B
+strong design vs other,international_student,1,17,-2.117,-2.06,more frequent in B
+strong design vs other,common,1,17,-2.117,-2.06,more frequent in B
+performance-only vs self-report-only,post,3,28,-1.897,-3.13,more frequent in B
+performance-only vs self-report-only,teacher,16,52,-0.846,-2.96,more frequent in B
+performance-only vs self-report-only,association,4,26,-1.536,-2.87,more frequent in B
+performance-only vs self-report-only,peer_feedback_literacy,1,23,-2.792,-2.75,more frequent in B
+performance-only vs self-report-only,writing_feedback_literacy,7,30,-1.121,-2.67,more frequent in B
+performance-only vs self-report-only,peer_review,4,23,-1.414,-2.61,more frequent in B
+performance-only vs self-report-only,critical_thinking,4,21,-1.323,-2.43,more frequent in B
+performance-only vs self-report-only,second,2,17,-1.803,-2.42,more frequent in B
+performance-only vs self-report-only,university_student,6,25,-1.093,-2.41,more frequent in B
+performance-only vs self-report-only,peer_feedback,20,52,-0.622,-2.37,more frequent in B
+performance-only vs self-report-only,mixed,9,30,-0.87,-2.29,more frequent in B
+performance-only vs self-report-only,relational,1,14,-2.299,-2.23,more frequent in B
+performance-only vs self-report-only,relationship,4,19,-1.223,-2.23,more frequent in B
+performance-only vs self-report-only,drawing,4,19,-1.223,-2.23,more frequent in B
+performance-only vs self-report-only,open,2,15,-1.678,-2.23,more frequent in B
+performance-only vs self-report-only,related,11,33,-0.765,-2.2,more frequent in B
+performance-only vs self-report-only,practice,19,48,-0.594,-2.19,more frequent in B
+performance-only vs self-report-only,community,1,13,-2.226,-2.15,more frequent in B
+performance-only vs self-report-only,china,1,13,-2.226,-2.15,more frequent in B
+performance-only vs self-report-only,methods,3,16,-1.339,-2.13,more frequent in B
+performance-only vs self-report-only,stage,4,18,-1.169,-2.12,more frequent in B
+performance-only vs self-report-only,item,5,20,-1.052,-2.11,more frequent in B
+performance-only vs self-report-only,workshop,7,24,-0.898,-2.09,more frequent in B
+performance-only vs self-report-only,validity,1,12,-2.146,-2.07,more frequent in B
+performance-only vs self-report-only,feedback_literacy_behavior,1,12,-2.146,-2.07,more frequent in B
+performance-only vs self-report-only,behavioural,1,12,-2.146,-2.07,more frequent in B
+performance-only vs self-report-only,enhancing,2,13,-1.536,-2.02,more frequent in B
+performance-only vs self-report-only,rating,2,13,-1.536,-2.02,more frequent in B
+performance-only vs self-report-only,high_school,1,11,-2.059,-1.98,more frequent in B
+performance-only vs self-report-only,interprofessional,1,11,-2.059,-1.98,more frequent in B
+performance-only vs self-report-only,educator,8,25,-0.805,-1.98,more frequent in B
+performance-only vs self-report-only,feedback_literacy_development,2,12,-1.456,-1.91,more frequent in B
+performance-only vs self-report-only,model,12,32,-0.647,-1.91,more frequent in B
+performance-only vs self-report-only,quality_feedback,2,12,-1.456,-1.91,more frequent in B
+performance-only vs self-report-only,socio,3,14,-1.205,-1.9,more frequent in B
+performance-only vs self-report-only,network,1,10,-1.965,-1.88,more frequent in B
+performance-only vs self-report-only,help,1,10,-1.965,-1.88,more frequent in B
+performance-only vs self-report-only,present,4,16,-1.051,-1.88,more frequent in B
+performance-only vs self-report-only,manage,1,10,-1.965,-1.88,more frequent in B
+performance-only vs self-report-only,tool,8,24,-0.764,-1.87,more frequent in B

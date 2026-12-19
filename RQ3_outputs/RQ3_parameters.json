@@ -1,0 +1,25 @@
+{
+  "sample_rows": 720,
+  "ai_involved": 189,
+  "human_only": 213,
+  "comparative_ai_human": 33,
+  "aifl_construct_documents": 15,
+  "definitional_sentences": 58,
+  "era_band_counts": {
+    "<=2021": 64,
+    "2022-2023": 119,
+    "2024": 106,
+    "2025-2026": 431
+  },
+  "topic_model": {
+    "method": "NMF",
+    "K": 8,
+    "random_state": 42,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 4,
+    "max_df": 0.6
+  }
+}

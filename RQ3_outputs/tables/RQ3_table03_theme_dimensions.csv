@@ -1,0 +1,14 @@
+﻿theme,dimension,ai_percent,human_percent,percentage_point_change,odds_ratio,fisher_p,fisher_q_bh
+Agency/autonomy,Explicit agency,23.8,14.6,9.3,1.83,0.0215,0.0404
+Agency/autonomy,Self-regulation,23.3,15.0,8.3,1.72,0.0411,0.0486
+Agency/autonomy,Proactivity,6.3,7.5,-1.2,0.83,0.698,0.698
+Trust/acceptance,Trust/reliance,32.3,16.0,16.3,2.51,0.000153,0.000665
+Trust/acceptance,Transparency/explainability,6.9,1.9,5.0,3.86,0.0227,0.0404
+Ethics/risk,Ethical principles,34.4,7.5,26.9,6.45,1.08e-11,1.4e-10
+Ethics/risk,Bias/privacy/risk,7.9,2.8,5.1,2.97,0.0249,0.0404
+Equity/inclusion,Equity/inclusion,18.5,11.3,7.3,1.79,0.0479,0.0519
+Equity/inclusion,Access/multilingualism,13.2,5.2,8.1,2.8,0.00511,0.0133
+Feedback uptake,Explicit uptake,19.6,11.7,7.8,1.83,0.0375,0.0486
+Feedback uptake,Action/enactment,56.1,45.1,11.0,1.56,0.0285,0.0411
+Conceptual redefinition,Redefinition language,43.9,19.2,24.7,3.28,9.61e-08,6.24e-07
+Conceptual redefinition,AI feedback literacy construct,6.3,0.9,5.4,7.15,0.00455,0.0133

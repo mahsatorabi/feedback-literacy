@@ -1,0 +1,69 @@
+﻿level,construct,era,n,matched,percent,ci95_low,ci95_high
+frame,Individual cognitive-affective,<=2021,64,58,90.6,81.0,95.6
+frame,Relational-dialogic,<=2021,64,40,62.5,50.3,73.3
+frame,Agentic,<=2021,64,17,26.6,17.3,38.5
+frame,Socio-political,<=2021,64,5,7.8,3.4,17.0
+frame,Digitally mediated,<=2021,64,26,40.6,29.5,52.9
+dimension,Cognitive,<=2021,64,53,82.8,71.8,90.1
+dimension,Affective,<=2021,64,29,45.3,33.7,57.4
+dimension,Individual capacity,<=2021,64,22,34.4,23.9,46.6
+dimension,Dialogic,<=2021,64,17,26.6,17.3,38.5
+dimension,Social-relational,<=2021,64,32,50.0,38.1,61.9
+dimension,Explicit agency,<=2021,64,5,7.8,3.4,17.0
+dimension,Self-regulation,<=2021,64,7,10.9,5.4,20.9
+dimension,Proactivity,<=2021,64,8,12.5,6.5,22.8
+dimension,Equity/inclusion,<=2021,64,5,7.8,3.4,17.0
+dimension,Power/critical,<=2021,64,0,0.0,0.0,5.7
+dimension,AI-specific,<=2021,64,0,0.0,0.0,5.7
+dimension,Digital infrastructure,<=2021,64,26,40.6,29.5,52.9
+frame,Individual cognitive-affective,2022-2023,119,109,91.6,85.2,95.4
+frame,Relational-dialogic,2022-2023,119,72,60.5,51.5,68.8
+frame,Agentic,2022-2023,119,35,29.4,22.0,38.1
+frame,Socio-political,2022-2023,119,15,12.6,7.8,19.8
+frame,Digitally mediated,2022-2023,119,52,43.7,35.1,52.7
+dimension,Cognitive,2022-2023,119,89,74.8,66.3,81.7
+dimension,Affective,2022-2023,119,52,43.7,35.1,52.7
+dimension,Individual capacity,2022-2023,119,47,39.5,31.2,48.5
+dimension,Dialogic,2022-2023,119,26,21.8,15.4,30.1
+dimension,Social-relational,2022-2023,119,66,55.5,46.5,64.1
+dimension,Explicit agency,2022-2023,119,14,11.8,7.1,18.8
+dimension,Self-regulation,2022-2023,119,13,10.9,6.5,17.8
+dimension,Proactivity,2022-2023,119,12,10.1,5.9,16.8
+dimension,Equity/inclusion,2022-2023,119,12,10.1,5.9,16.8
+dimension,Power/critical,2022-2023,119,3,2.5,0.9,7.2
+dimension,AI-specific,2022-2023,119,5,4.2,1.8,9.5
+dimension,Digital infrastructure,2022-2023,119,50,42.0,33.5,51.0
+frame,Individual cognitive-affective,2024,106,96,90.6,83.5,94.8
+frame,Relational-dialogic,2024,106,53,50.0,40.6,59.4
+frame,Agentic,2024,106,31,29.2,21.4,38.5
+frame,Socio-political,2024,106,11,10.4,5.9,17.6
+frame,Digitally mediated,2024,106,38,35.8,27.4,45.3
+dimension,Cognitive,2024,106,81,76.4,67.5,83.5
+dimension,Affective,2024,106,46,43.4,34.4,52.9
+dimension,Individual capacity,2024,106,32,30.2,22.3,39.5
+dimension,Dialogic,2024,106,14,13.2,8.0,21.0
+dimension,Social-relational,2024,106,46,43.4,34.4,52.9
+dimension,Explicit agency,2024,106,14,13.2,8.0,21.0
+dimension,Self-regulation,2024,106,11,10.4,5.9,17.6
+dimension,Proactivity,2024,106,10,9.4,5.2,16.5
+dimension,Equity/inclusion,2024,106,10,9.4,5.2,16.5
+dimension,Power/critical,2024,106,1,0.9,0.2,5.2
+dimension,AI-specific,2024,106,9,8.5,4.5,15.4
+dimension,Digital infrastructure,2024,106,36,34.0,25.6,43.4
+frame,Individual cognitive-affective,2025-2026,431,390,90.5,87.3,92.9
+frame,Relational-dialogic,2025-2026,431,264,61.3,56.6,65.7
+frame,Agentic,2025-2026,431,162,37.6,33.1,42.3
+frame,Socio-political,2025-2026,431,84,19.5,16.0,23.5
+frame,Digitally mediated,2025-2026,431,270,62.6,58.0,67.1
+dimension,Cognitive,2025-2026,431,343,79.6,75.5,83.1
+dimension,Affective,2025-2026,431,203,47.1,42.4,51.8
+dimension,Individual capacity,2025-2026,431,152,35.3,30.9,39.9
+dimension,Dialogic,2025-2026,431,91,21.1,17.5,25.2
+dimension,Social-relational,2025-2026,431,237,55.0,50.3,59.6
+dimension,Explicit agency,2025-2026,431,88,20.4,16.9,24.5
+dimension,Self-regulation,2025-2026,431,86,20.0,16.5,24.0
+dimension,Proactivity,2025-2026,431,30,7.0,4.9,9.8
+dimension,Equity/inclusion,2025-2026,431,81,18.8,15.4,22.8
+dimension,Power/critical,2025-2026,431,4,0.9,0.4,2.4
+dimension,AI-specific,2025-2026,431,175,40.6,36.1,45.3
+dimension,Digital infrastructure,2025-2026,431,191,44.3,39.7,49.0

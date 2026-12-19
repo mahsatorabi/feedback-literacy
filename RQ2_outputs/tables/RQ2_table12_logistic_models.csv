@@ -1,0 +1,53 @@
+﻿outcome,model,predictor,OR,ci95_low,ci95_high,p,n,q_bh
+Experimental or longitudinal design,unadjusted,Perceptual self-report,1.284,0.902,1.829,0.165,720,0.268
+Experimental or longitudinal design,unadjusted,Performance/objective data,1.663,1.171,2.361,0.00448,720,0.0194
+Experimental or longitudinal design,unadjusted,Behavioural/observational data,1.157,0.793,1.689,0.448,720,0.643
+Experimental or longitudinal design,unadjusted,Qualitative/interview data,1.298,0.901,1.869,0.161,720,0.268
+Experimental or longitudinal design,unadjusted,Mixed methods,2.12,1.299,3.46,0.00265,720,0.0194
+Experimental or longitudinal design,unadjusted,Review/synthesis,1.609,0.865,2.993,0.133,720,0.268
+Experimental or longitudinal design,unadjusted,Learning analytics/traces,1.107,0.46,2.662,0.82,720,0.82
+Experimental or longitudinal design,unadjusted,Scale validation/psychometrics,0.939,0.572,1.541,0.804,720,0.82
+Experimental or longitudinal design,unadjusted,Number of coded dimensions,1.167,1.049,1.297,0.00443,720,0.0194
+Experimental or longitudinal design,unadjusted,Student feedback literacy (SFL),0.89,0.583,1.358,0.588,720,0.695
+Experimental or longitudinal design,unadjusted,Teacher feedback literacy (TFL),0.639,0.347,1.176,0.15,720,0.268
+Experimental or longitudinal design,unadjusted,AI/digital feedback literacy (AIFL),1.447,0.501,4.183,0.495,720,0.643
+Experimental or longitudinal design,unadjusted,Peer feedback literacy,2.543,1.041,6.213,0.0405,720,0.132
+Experimental or longitudinal design,adjusted,Perceptual self-report,1.195,0.834,1.712,0.333,720,0.555
+Experimental or longitudinal design,adjusted,Performance/objective data,1.594,1.111,2.287,0.0113,720,0.0732
+Experimental or longitudinal design,adjusted,Behavioural/observational data,1.107,0.755,1.623,0.604,720,0.755
+Experimental or longitudinal design,adjusted,Qualitative/interview data,1.198,0.826,1.738,0.342,720,0.555
+Experimental or longitudinal design,adjusted,Mixed methods,2.216,1.342,3.659,0.00186,720,0.0242
+Experimental or longitudinal design,adjusted,Review/synthesis,1.461,0.773,2.762,0.243,720,0.526
+Experimental or longitudinal design,adjusted,Learning analytics/traces,1.048,0.423,2.596,0.919,720,0.919
+Experimental or longitudinal design,adjusted,Scale validation/psychometrics,0.923,0.557,1.528,0.754,720,0.817
+Experimental or longitudinal design,adjusted,Number of coded dimensions,1.145,1.022,1.283,0.0197,720,0.0853
+Experimental or longitudinal design,adjusted,Student feedback literacy (SFL),0.902,0.588,1.386,0.639,720,0.755
+Experimental or longitudinal design,adjusted,Teacher feedback literacy (TFL),0.683,0.37,1.26,0.223,720,0.526
+Experimental or longitudinal design,adjusted,AI/digital feedback literacy (AIFL),1.455,0.504,4.2,0.488,720,0.705
+Experimental or longitudinal design,adjusted,Peer feedback literacy,2.682,1.092,6.586,0.0314,720,0.102
+Performance/achievement outcome,unadjusted,Perceptual self-report,1.216,0.821,1.799,0.329,720,0.729
+Performance/achievement outcome,unadjusted,Performance/objective data,27.637,15.724,48.576,8.76e-31,720,1.14e-29
+Performance/achievement outcome,unadjusted,Behavioural/observational data,1.199,0.795,1.808,0.387,720,0.729
+Performance/achievement outcome,unadjusted,Qualitative/interview data,0.872,0.583,1.304,0.504,720,0.729
+Performance/achievement outcome,unadjusted,Mixed methods,1.239,0.696,2.206,0.467,720,0.729
+Performance/achievement outcome,unadjusted,Review/synthesis,1.828,0.894,3.737,0.0984,720,0.426
+Performance/achievement outcome,unadjusted,Learning analytics/traces,0.947,0.354,2.532,0.913,720,0.926
+Performance/achievement outcome,unadjusted,Scale validation/psychometrics,0.975,0.575,1.653,0.926,720,0.926
+Performance/achievement outcome,unadjusted,Number of coded dimensions,0.844,0.749,0.952,0.00559,720,0.0364
+Performance/achievement outcome,unadjusted,Student feedback literacy (SFL),1.21,0.758,1.932,0.424,720,0.729
+Performance/achievement outcome,unadjusted,Teacher feedback literacy (TFL),0.902,0.479,1.699,0.751,720,0.926
+Performance/achievement outcome,unadjusted,AI/digital feedback literacy (AIFL),1.708,0.461,6.325,0.423,720,0.729
+Performance/achievement outcome,unadjusted,Peer feedback literacy,1.067,0.319,3.573,0.916,720,0.926
+Performance/achievement outcome,adjusted,Perceptual self-report,1.094,0.729,1.641,0.666,720,0.925
+Performance/achievement outcome,adjusted,Performance/objective data,30.31,16.84,54.554,5.45e-30,720,7.08e-29
+Performance/achievement outcome,adjusted,Behavioural/observational data,1.185,0.775,1.811,0.433,720,0.703
+Performance/achievement outcome,adjusted,Qualitative/interview data,0.749,0.493,1.138,0.176,720,0.61
+Performance/achievement outcome,adjusted,Mixed methods,1.307,0.72,2.373,0.379,720,0.703
+Performance/achievement outcome,adjusted,Review/synthesis,1.644,0.785,3.443,0.188,720,0.61
+Performance/achievement outcome,adjusted,Learning analytics/traces,0.823,0.289,2.348,0.716,720,0.925
+Performance/achievement outcome,adjusted,Scale validation/psychometrics,0.968,0.561,1.67,0.908,720,0.925
+Performance/achievement outcome,adjusted,Number of coded dimensions,0.81,0.71,0.925,0.00182,720,0.0118
+Performance/achievement outcome,adjusted,Student feedback literacy (SFL),1.236,0.763,2.002,0.389,720,0.703
+Performance/achievement outcome,adjusted,Teacher feedback literacy (TFL),1.063,0.556,2.03,0.854,720,0.925
+Performance/achievement outcome,adjusted,AI/digital feedback literacy (AIFL),1.966,0.533,7.257,0.31,720,0.703
+Performance/achievement outcome,adjusted,Peer feedback literacy,1.063,0.301,3.756,0.925,720,0.925

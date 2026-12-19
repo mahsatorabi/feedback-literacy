@@ -1,0 +1,31 @@
+﻿scenario,n,theme,OR_ai_vs_human,ci95_low,ci95_high,p,q_bh
+full_ai_vs_human,402,Agency/autonomy,1.36,0.857,2.16,0.192,0.231
+full_ai_vs_human,402,Trust/acceptance,1.822,1.078,3.079,0.0251,0.0503
+full_ai_vs_human,402,Ethics/risk,4.984,2.674,9.289,4.29e-07,2.57e-06
+full_ai_vs_human,402,Equity/inclusion,1.29,0.743,2.239,0.365,0.365
+full_ai_vs_human,402,Feedback uptake,1.415,0.898,2.23,0.134,0.202
+full_ai_vs_human,402,Conceptual redefinition,2.679,1.635,4.388,9.12e-05,0.000274
+ai_only_vs_human,337,Agency/autonomy,1.648,0.99,2.742,0.0547,0.0821
+ai_only_vs_human,337,Trust/acceptance,1.814,1.021,3.222,0.0423,0.0821
+ai_only_vs_human,337,Ethics/risk,6.06,3.145,11.678,7.28e-08,4.37e-07
+ai_only_vs_human,337,Equity/inclusion,1.55,0.855,2.811,0.149,0.178
+ai_only_vs_human,337,Feedback uptake,1.389,0.84,2.296,0.2,0.2
+ai_only_vs_human,337,Conceptual redefinition,2.907,1.688,5.009,0.00012,0.00036
+genai_strict_vs_human,330,Agency/autonomy,1.773,1.035,3.036,0.0371,0.0741
+genai_strict_vs_human,330,Trust/acceptance,1.678,0.918,3.067,0.0926,0.139
+genai_strict_vs_human,330,Ethics/risk,7.106,3.357,15.038,2.95e-07,1.77e-06
+genai_strict_vs_human,330,Equity/inclusion,1.24,0.661,2.327,0.503,0.503
+genai_strict_vs_human,330,Feedback uptake,1.369,0.806,2.325,0.245,0.294
+genai_strict_vs_human,330,Conceptual redefinition,2.99,1.683,5.313,0.000188,0.000565
+within_2025_2026,281,Agency/autonomy,1.374,0.827,2.283,0.219,0.263
+within_2025_2026,281,Trust/acceptance,1.662,0.956,2.889,0.0717,0.143
+within_2025_2026,281,Ethics/risk,6.907,3.263,14.617,4.37e-07,2.62e-06
+within_2025_2026,281,Equity/inclusion,1.371,0.761,2.469,0.294,0.294
+within_2025_2026,281,Feedback uptake,1.499,0.903,2.489,0.118,0.177
+within_2025_2026,281,Conceptual redefinition,3.339,1.918,5.813,2.03e-05,6.08e-05
+articles_only,324,Agency/autonomy,1.247,0.729,2.132,0.421,0.505
+articles_only,324,Trust/acceptance,1.655,0.919,2.98,0.0931,0.14
+articles_only,324,Ethics/risk,8.124,3.603,18.314,4.4e-07,2.64e-06
+articles_only,324,Equity/inclusion,1.081,0.57,2.051,0.811,0.811
+articles_only,324,Feedback uptake,1.639,0.973,2.76,0.0632,0.126
+articles_only,324,Conceptual redefinition,3.385,1.9,6.031,3.5e-05,0.000105

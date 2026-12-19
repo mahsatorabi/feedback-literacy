@@ -1,0 +1,55 @@
+{
+  "input_rows": 19694,
+  "unique_eid": 19694,
+  "unique_doi_nonempty": 18248,
+  "core_feedback_literacy_rows": 759,
+  "analysis_ready_core_rows": 720,
+  "broad_search_rows": 18935,
+  "exact_duplicate_groups": 51,
+  "exact_duplicate_rows": 121,
+  "near_duplicate_pairs_above_0_94": 142,
+  "combined_duplicate_groups": 143,
+  "engineering_noise_rows": 2462,
+  "non_english_rows": 518,
+  "short_abstract_rows": 1092,
+  "mojibake_repaired_rows": 3,
+  "boilerplate_removed_rows": 16620,
+  "html_unescaped_rows": 10,
+  "year_min": 1956,
+  "year_max": 2027,
+  "rows_2027": 79,
+  "year_band_counts": {
+    "2022-2023": 2937,
+    "2024": 1898,
+    "2025-2026": 6401,
+    "2027": 79,
+    "<=2021": 8379
+  },
+  "domain_primary_counts": {
+    "education_general": 8951,
+    "language_applied_linguistics": 3078,
+    "health_professional": 3033,
+    "engineering_information_theory": 2462,
+    "other": 1942,
+    "technology_ai": 228
+  },
+  "concept_tag_counts": {
+    "ai_related": 2986,
+    "social_dialogic": 6421,
+    "equity": 2192,
+    "measurement": 6928,
+    "longitudinal": 781,
+    "feedback_literacy": 759,
+    "peer_feedback": 1513,
+    "experimental": 3602,
+    "self_regulation": 2045,
+    "definition": 1090,
+    "review_bibliometric": 1031,
+    "ai_feedback_literacy": 10,
+    "teacher_feedback_literacy": 81
+  },
+  "outputs": {
+    "all": "D:\\Uni of Birjand\\articles\\Dr Ramazanzadeh\\data_preprocessed.csv",
+    "core": "D:\\Uni of Birjand\\articles\\Dr Ramazanzadeh\\data_preprocessed_core.csv"
+  }
+}

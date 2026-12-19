@@ -1,0 +1,9 @@
+﻿topic,label,top_terms,spearman_rho_year,spearman_p,mean_weight_<=2021,mean_weight_2022-2023,mean_weight_2024,mean_weight_2025-2026
+T1,General higher-education feedback process,"student, higher_education, feedback, feedback_process, learner, educator, work, workplace, student_feedback_literacy, process",-0.293,9.36e-16,0.046,0.037,0.031,0.023
+T2,Generative-AI and ChatGPT feedback,"genai, generated_feedback, chatgpt, generative_ai, revision, feedback, based, supported, generative_ai_genai, human",0.481,6.91e-43,0.006,0.007,0.009,0.05
+T3,Writing and peer feedback literacy,"writing_feedback_literacy, peer_feedback, student_feedback_literacy, writing, student_writing, teacher_feedback, feedback_literacy_writing, second_language, engagement, mixed",0.025,0.511,0.025,0.022,0.034,0.028
+T4,Teacher feedback literacy and practice,"teacher_feedback_literacy, teacher, tfl, teacher_feedback, practice, giving, feedback_practice, technology, writing_teacher, feedback",-0.063,0.0902,0.02,0.04,0.026,0.019
+T5,Measurement scales and validity,"scale, student_feedback_literacy, validity, item, student_feedback_literacy_scale, instrument, confirmatory_factor, sfl, flbs, reliability",0.061,0.103,0.007,0.017,0.026,0.022
+T6,Pre-service teacher education interventions,"pre, service_teacher, pre service_teacher, teacher_education, intervention, post, preservice_teacher, service, workshop, digital_feedback_literacy",0.08,0.032,0.016,0.021,0.017,0.022
+T7,Self-regulated learning and self-assessment,"self, assessment, regulated, self assessment, regulated_learning, self regulated_learning, reflection, self reflection, feedback_literacy_self, feedback_literacy_self regulated",0.074,0.0468,0.016,0.024,0.019,0.028
+T8,Peer review and publication practices,"peer_review, review, journal, journal_peer, review_process, reviewer, peer, peer_reviewer, applied_linguistics, publication",-0.144,0.000104,0.033,0.016,0.033,0.014

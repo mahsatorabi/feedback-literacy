@@ -1,0 +1,23 @@
+﻿level,construct,model,n,OR_per_year,OR_per_5_years,ci95_low,ci95_high,p,q_bh
+frame,Individual cognitive-affective,unadjusted,720,0.96,0.82,0.832,1.108,0.575,0.677
+frame,Relational-dialogic,unadjusted,720,1.017,1.09,0.938,1.103,0.677,0.677
+frame,Agentic,unadjusted,720,1.106,1.65,1.012,1.208,0.0262,0.0437
+frame,Socio-political,unadjusted,720,1.203,2.52,1.057,1.369,0.00502,0.0125
+frame,Digitally mediated,unadjusted,720,1.235,2.87,1.135,1.344,9.67e-07,4.84e-06
+frame,Individual cognitive-affective,adjusted,720,0.924,0.67,0.796,1.071,0.294,0.367
+frame,Relational-dialogic,adjusted,720,1.001,1.01,0.92,1.089,0.98,0.98
+frame,Agentic,adjusted,720,1.092,1.55,0.997,1.195,0.0568,0.0947
+frame,Socio-political,adjusted,720,1.181,2.3,1.035,1.347,0.0132,0.0331
+frame,Digitally mediated,adjusted,720,1.21,2.6,1.11,1.32,1.53e-05,7.67e-05
+dimension,Cognitive,adjusted,720,0.956,0.8,0.863,1.058,0.384,0.658
+dimension,Affective,adjusted,720,1.003,1.02,0.923,1.09,0.942,0.942
+dimension,Individual capacity,adjusted,720,0.958,0.81,0.878,1.044,0.328,0.656
+dimension,Dialogic,adjusted,720,0.987,0.94,0.893,1.092,0.801,0.935
+dimension,Social-relational,adjusted,720,1.008,1.04,0.928,1.094,0.857,0.935
+dimension,Explicit agency,adjusted,720,1.194,2.42,1.049,1.359,0.00744,0.031
+dimension,Self-regulation,adjusted,720,1.176,2.24,1.035,1.335,0.013,0.0389
+dimension,Proactivity,adjusted,720,0.886,0.54,0.774,1.013,0.0775,0.186
+dimension,Equity/inclusion,adjusted,720,1.207,2.56,1.051,1.386,0.00775,0.031
+dimension,Power/critical,adjusted,720,0.939,0.73,0.638,1.382,0.749,0.935
+dimension,AI-specific,adjusted,720,2.632,126.23,2.116,3.273,3.34e-18,4.01e-17
+dimension,Digital infrastructure,adjusted,720,1.011,1.05,0.93,1.099,0.802,0.935

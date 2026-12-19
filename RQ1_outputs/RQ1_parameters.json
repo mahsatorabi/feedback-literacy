@@ -1,0 +1,37 @@
+{
+  "sample_rows": 720,
+  "year_min": 2017,
+  "year_max": 2026,
+  "era_band_counts": {
+    "<=2021": 64,
+    "2022-2023": 119,
+    "2024": 106,
+    "2025-2026": 431
+  },
+  "topic_model": {
+    "method": "NMF",
+    "K": 8,
+    "random_state": 42,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 4,
+    "max_df": 0.6
+  },
+  "definitional_sentences": 62,
+  "frame_prevalence_early": {
+    "Individual cognitive-affective": 90.6,
+    "Relational-dialogic": 62.5,
+    "Agentic": 26.6,
+    "Socio-political": 7.8,
+    "Digitally mediated": 40.6
+  },
+  "frame_prevalence_recent": {
+    "Individual cognitive-affective": 90.5,
+    "Relational-dialogic": 61.3,
+    "Agentic": 37.6,
+    "Socio-political": 19.5,
+    "Digitally mediated": 62.6
+  }
+}
